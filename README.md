@@ -31,14 +31,17 @@
 
 ## Testes
 
-Para verificar possíveis problemas no código:
-
 ```bash
 flutter analyze
-```
-
-Para executar os testes automatizados:
-
-```bash
 flutter test
 ```
+
+## Screenshots
+
+As capturas de tela do aplicativo estão disponíveis na pasta
+`screenshots/`, localizada na raiz do projeto.
+
+- `screenshots/tela_inicial.png`
+- `screenshots/menu_lugares.png`
+- `screenshots/cadastro_lugar.png`
+- `screenshots/detalhes_lugar.png`
